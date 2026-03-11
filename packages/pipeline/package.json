@@ -25,7 +25,7 @@
     "fastify-cli": "^5.5.1",
     "fastify-metrics": "^10.0.0",
     "fastify-plugin": "^4.3.0",
-    "luxon": "^3.3.0",
+    "luxon": "^3.7.2",
     "mysql2": "^2.3.3",
     "node-schedule": "^2.1.1",
     "pino": "^8.7.0",
@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@fastify/type-provider-json-schema-to-ts": "^2.1.1",
-    "@types/luxon": "^3.3.1",
+    "@types/luxon": "^3.7.1",
     "@types/node": "^18.0.0",
     "@types/node-schedule": "^2.1.0",
     "fastify-tsconfig": "^1.0.1",
