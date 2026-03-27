@@ -42,6 +42,6 @@
     "pino-sentry-transport": "^1.0.4",
     "pinyin-pro": "^3.16.6",
     "reflect-metadata": "^0.1.13",
-    "yaml": "^2.2.2"
+    "yaml": "^2.8.3"
   }
 }
