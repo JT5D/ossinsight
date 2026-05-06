@@ -29,7 +29,7 @@
     "@prisma/client": "4.13.0",
     "@sentry/node": "^7.57.0",
     "async": "^3.2.4",
-    "axios": "^0.27.2",
+    "axios": "^0.31.1",
     "commander": "^9.4.0",
     "env-schema": "^5.2.0",
     "eslint": "^8.27.0",
@@ -42,6 +42,6 @@
     "pino-sentry-transport": "^1.0.4",
     "pinyin-pro": "^3.16.6",
     "reflect-metadata": "^0.1.13",
-    "yaml": "^2.2.2"
+    "yaml": "^2.8.3"
   }
 }
